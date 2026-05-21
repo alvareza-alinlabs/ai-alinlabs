@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "badge": "Koleksi Musim Panas 2026",
+    "title": "Tampil Percaya Diri",
+    "highlight": "Kapan Saja.",
+    "description": "Temukan gaya personalmu bersama koleksi fashion UMKM lokal berkualitas premium dengan harga bersahabat. Dibuat dengan material ternyaman untuk aktivitas harianmu.",
+    "ctaPrimary": "Belanja Sekarang",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop"
+  },
+  "features": [
+    {
+      "icon": "Truck",
+      "title": "Gratis Ongkir",
+      "description": "Nikmati pengiriman gratis ke seluruh Indonesia tanpa minimum belanja khusus hari ini."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Bahan Premium",
+      "description": "Menggunakan kain pilihan yang sejuk, menyerap keringat, dan tahan lama untuk dipakai seharian."
+    },
+    {
+      "icon": "Sparkles",
+      "title": "Garansi Tukar",
+      "description": "Ukuran tidak pas? Tersedia layanan penukaran barang mudah dalam 7 hari setelah diterima."
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Kemeja Linen Casual",
+      "category": "Atasan Wanita",
+      "price": "Rp 149.000",
+      "oldPrice": "Rp 199.000",
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?q=80&w=1000&auto=format&fit=crop",
+      "isNew": true,
+      "discount": "25% OFF"
+    },
+    {
+      "id": 2,
+      "name": "Kulot Highwaist Premium",
+      "category": "Celana & Rok",
+      "price": "Rp 165.000",
+      "image": "https://images.unsplash.com/photo-1623609163859-ca93c959b98a?q=80&w=1000&auto=format&fit=crop",
+      "isNew": false
+    },
+    {
+      "id": 3,
+      "name": "Tote Bag Kanvas Estetik",
+      "category": "Aksesoris",
+      "price": "Rp 85.000",
+      "oldPrice": "Rp 120.000",
+      "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=1000&auto=format&fit=crop",
+      "isNew": true,
+      "discount": "PROMO"
+    },
+    {
+      "id": 4,
+      "name": "Blouse Rayon Ruffle",
+      "category": "Atasan Wanita",
+      "price": "Rp 135.000",
+      "image": "https://images.unsplash.com/photo-1551806316-2de5122afb6a?q=80&w=1000&auto=format&fit=crop",
+      "isNew": false
+    }
+  ],
+  "categories": [
+    { "id": "c1", "name": "Pakaian Pria", "icon": "Shirt", "itemCount": "120+ Produk" },
+    { "id": "c2", "name": "Pakaian Wanita", "icon": "Dress", "itemCount": "250+ Produk" },
+    { "id": "c3", "name": "Aksesoris", "icon": "Watch", "itemCount": "85+ Produk" },
+    { "id": "c4", "name": "Sepatu", "icon": "Footprints", "itemCount": "90+ Produk" },
+    { "id": "c5", "name": "Tas & Ransel", "icon": "Briefcase", "itemCount": "110+ Produk" },
+    { "id": "c6", "name": "Pakaian Anak", "icon": "Baby", "itemCount": "70+ Produk" }
+  ],
+  "transactionSteps": [
+    {
+      "step": "1",
+      "title": "Pilih Produk",
+      "description": "Cari dan pilih produk fashion favoritmu dari katalog kami.",
+      "icon": "Search"
+    },
+    {
+      "step": "2",
+      "title": "Checkout",
+      "description": "Lengkapi alamat pengiriman dan pilih metode pembayaran.",
+      "icon": "ShoppingBag"
+    },
+    {
+      "step": "3",
+      "title": "Pembayaran",
+      "description": "Lakukan pembayaran dengan metode yang aman dan terpercaya.",
+      "icon": "CreditCard"
+    },
+    {
+      "step": "4",
+      "title": "Barang Dikirim",
+      "description": "Duduk manis, kurir kami akan mengantar pesanan ke rumahmu.",
+      "icon": "Truck"
+    }
+  ],
+  "promo": {
+    "title": "Flash Sale Akhir Bulan!",
+    "subtitle": "Diskon Ekstra 20%",
+    "description": "Segera checkout keranjang belanjaanmu sekarang. Promo berlaku tanpa minimum pembelian. Kuota terbatas untuk 100 pembeli pertama hari ini.",
+    "code": "MYSTYLE20"
+  },
+  "testimonials": [
+    {
+      "name": "Sarah A.",
+      "role": "Pekerja Kantoran",
+      "text": "Beneran kaget sama kualitasnya! Bahan linennya adem banget dipakai ngantor seharian, potongannya juga pas di badan."
+    },
+    {
+      "name": "Dina M.",
+      "role": "Mahasiswi",
+      "text": "Tote bag-nya lucu parah buat ngampus. Muat laptop dan kelihatan kokoh. Pengirimannya juga cepet banget sumpah."
+    },
+    {
+      "name": "Amelia P.",
+      "role": "Ibu Rumah Tangga",
+      "text": "Udah order ke-3 kalinya disini. Kulot highwaist nya bikin kaki kelihatan jenjang. Support terus UMKM lokal!"
+    }
+  ],
+  "footer": {
+    "address": "Jl. Kreatif No. 128, Kawasan Creative Hub, Bandung, Jawa Barat 40115",
+    "phone": "+62 812-3456-7890",
+    "email": "hello@myfashion-id.com"
+  }
+}

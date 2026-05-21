@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: AlinLabs Indonesia",
+  "description": "Platform riset AI tingkat lanjut. Pilih antara kecepatan Flash atau kecerdasan Pro Preview dengan Thinking Process. Mendukung generasi dokumen ilmiah, tabel data, dan visualisasi gambar.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

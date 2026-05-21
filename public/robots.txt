@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-alinlabs.vercel.app/sitemap.xml

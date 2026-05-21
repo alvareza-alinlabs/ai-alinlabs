@@ -1,0 +1,9 @@
+{
+  "name": "RasaNusantara UMKM Landing Page",
+  "version": "1.0.0",
+  "description": "A fully responsive landing page for an independent local business.",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

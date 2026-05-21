@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="AlinLabs - Platform Riset AI Tingkat Lanjut di Indonesia dari Purwakarta. Temukan platform kecerdasan buatan terdepan untuk riset, dokumen ilmiah, mind map, koding, dan analisis statistik terpadu di Indonesia." />
+    <meta name="keywords" content="AI Purwakarta, AI Indonesia, AI Alin Labs, ai purwakarta, ai indonesia, ai apa, platform ai indonesia, ai purwakarta indonesia, alin labs, alinlabs, artificial intelligence indonesia, riset ai, platform kecerdasan buatan, teknologi ai indonesia, software ai, bot chat pintar, ai terbaru indonesia, tabulasi statistik ai" />
+    <meta name="author" content="AlinLabs" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ai-alinlabs.vercel.app/" />
+    <meta property="og:title" content="AlinLabs - Platform Riset AI Tingkat Lanjut Indonesia" />
+    <meta property="og:description" content="Platform riset AI tingkat lanjut di Indonesia buatan Purwakarta. Mendukung generasi dokumen ilmiah, tabel data, mindmap, koding, dan visualisasi gambar." />
+    <meta property="og:image" content="https://ai-alinlabs.vercel.app/gambar/banner1.webp" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://ai-alinlabs.vercel.app/" />
+    <meta property="twitter:title" content="AlinLabs - Platform Riset AI Tingkat Lanjut Indonesia" />
+    <meta property="twitter:description" content="Platform riset AI tingkat lanjut di Indonesia buatan Purwakarta. Mendukung generasi dokumen ilmiah, tabel data, mindmap, koding, dan visualisasi gambar." />
+    <meta property="twitter:image" content="https://ai-alinlabs.vercel.app/gambar/banner1.webp" />
+
+    <!-- Canonical URL & Theme Color -->
+    <link rel="canonical" href="https://ai-alinlabs.vercel.app/" />
+    <meta name="theme-color" content="#076EF9" />
+    <link rel="apple-touch-icon" href="/gambar/logo-icon.png">
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "AlinLabs",
+      "url": "https://ai-alinlabs.vercel.app/",
+      "logo": "https://ai-alinlabs.vercel.app/gambar/logo-icon.png",
+      "description": "Platform riset AI tingkat lanjut di Indonesia buatan Purwakarta. Mendukung generasi dokumen ilmiah, mindmap, koding, dan visualisasi gambar.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Purwakarta",
+        "addressRegion": "Jawa Barat",
+        "addressCountry": "ID"
+      },
+      "keywords": "AI Purwakarta, AI Indonesia, AI Alin Labs"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AlinLabs",
+      "url": "https://ai-alinlabs.vercel.app/",
+      "description": "Platform Riset AI Tingkat Lanjut Indonesia",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://ai-alinlabs.vercel.app/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <title>AlinLabs - Platform Riset AI Tingkat Lanjut & Solusi Digital Indonesia</title>
+    <link rel="icon" type="image/x-icon" href="/gambar/logo.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      const brandColor = {
+        50: '#eef5ff',
+        100: '#d9e8ff',
+        200: '#bbd7ff',
+        300: '#8cc0ff',
+        400: '#56a0ff',
+        500: '#076EF9', /* Solid Accent (Main Darker Blue) */
+        600: '#0556ce',
+        700: '#0444a4',
+        800: '#033786',
+        900: '#022e6e',
+        950: '#011c47',
+      };
+
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: brandColor,
+              indigo: brandColor,
+              purple: brandColor,
+              violet: brandColor,
+              emerald: brandColor,
+              cyan: brandColor,
+              teal: brandColor,
+              blue: brandColor,
+              sky: brandColor,
+              red: brandColor,
+              rose: brandColor,
+              pink: brandColor,
+              orange: brandColor,
+              amber: brandColor,
+              yellow: brandColor,
+              lime: brandColor,
+              green: brandColor,
+              fuchsia: brandColor,
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        overflow: hidden;
+        background-color: #fbfbfd; 
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+
+
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      
+      /* Target specific elements that shouldn't show scrollbars but should scroll */
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(7, 110, 249, 0.5); 
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(7, 110, 249, 0.8); 
+      }
+
+      /* Animations */
+      @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+      .animate-shimmer {
+        background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.05) 50%, rgba(255,255,255,0) 100%);
+        background-size: 200% 100%;
+        animation: shimmer 2s infinite linear;
+      }
+      
+      /* Chart Component Outlines */
+      .recharts-wrapper,
+      .recharts-responsive-container,
+      .recharts-surface,
+      .recharts-surface:focus,
+      .recharts-surface:focus-visible,
+      .recharts-wrapper:focus,
+      .recharts-responsive-container:focus,
+      .recharts-wrapper * {
+        outline: none !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "html-to-image": "https://esm.sh/html-to-image@1.11.11"
+  }
+}
+</script>
+</head>
+  <body class="transition-colors duration-500">
+    <div id="root" class="h-screen w-full relative"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+/* TEAM */
+  Developer: AlinLabs Team
+  Location: Purwakarta, Indonesia
+  Project: AI Laboratory Indonesia
+  Website: https://ai-alinlabs.vercel.app/
+
+/* SITE */
+  Standard: HTML5, CSS3, ES2022
+  Components: React, Vite, Tailwind CSS
+  Language: Indonesian (id)
